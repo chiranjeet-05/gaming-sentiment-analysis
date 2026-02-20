@@ -1,0 +1,26 @@
+text,pred_label,pred_num,true_label,true_num,max_prob
+"this game is so amazing i love playing it",Positive,3,Positive,3,0.92
+"graphics are stunning and gameplay smooth",Strongly Positive,4,Strongly Positive,4,0.95
+"servers keep lagging i hate this",Strongly Negative,0,Strongly Negative,0,0.88
+"matchmaking is trash and unfair",Negative,1,Negative,1,0.82
+"nothing special feels average",Neutral,2,Neutral,2,0.74
+"controls feel responsive great job devs",Positive,3,Positive,3,0.91
+"worst update ever ruined the experience",Strongly Negative,0,Strongly Negative,0,0.93
+"game isn't bad but could be better",Neutral,2,Neutral,2,0.63
+"I’m totally addicted best game ever",Strongly Positive,4,Strongly Positive,4,0.97
+"toxic players everywhere annoying",Negative,1,Negative,1,0.80
+"this is fine not too good not too bad",Neutral,2,Neutral,2,0.58
+"great mechanics and very polished",Positive,3,Positive,3,0.89
+"developers don’t care anymore useless patch",Negative,1,Negative,1,0.79
+"excellent visuals and satisfying gameplay",Strongly Positive,4,Strongly Positive,4,0.96
+"i feel frustrated playing this mode",Negative,1,Negative,1,0.76
+"just boring nothing exciting",Negative,1,Negative,1,0.70
+"amazing update fixed everything",Positive,3,Positive,3,0.88
+"great optimization runs smooth now",Positive,3,Positive,3,0.90
+"this boss fight sucks terribly designed",Strongly Negative,0,Strongly Negative,0,0.84
+"loving the new skins very cool",Positive,3,Positive,3,0.87
+"terrible experience constant crashes",Strongly Negative,0,Strongly Negative,0,0.91
+"gameplay loop is repetitive meh",Neutral,2,Neutral,2,0.60
+"really fun with friends highly recommend",Strongly Positive,4,Strongly Positive,4,0.94
+"uninstalled never touching this game again",Strongly Negative,0,Strongly Negative,0,0.89
+"its okay i guess nothing crazy",Neutral,2,Positive,3,0.65

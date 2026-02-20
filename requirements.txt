@@ -1,0 +1,9 @@
+streamlit
+transformers
+torch
+pandas
+pyecharts
+streamlit-echarts
+youtube-comment-downloader
+beautifulsoup4
+requests
